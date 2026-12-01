@@ -1,55 +1,36 @@
-###
+# Thibault Schmitt
 
-<h1 align="left">Hey 👋🏽 <br>Welcome to my universe 🚀</h1>
+Développeur fullstack freelance React / Node.js, basé à Marseille.
 
-###
+Votre développeur est parti, ou le poste est ouvert depuis des semaines, et la roadmap glisse. Je prends le relais dans votre code le temps que vous recrutiez, ou je renforce votre équipe produit sur un chantier précis.
 
-<h4 align="left">Skills:</h4>
+### Produits livrés
 
-###
+- **PodMax** · la plateforme d'un studio de podcast, de la réservation au montage, plus de 1 500 créateurs accueillis
+- **Dashr** · un SaaS qui trouve les offres et postule la nuit à la place du candidat
+- **Hospitalidée** · n°1 des avis santé en France, plus de 1,1 million de visiteurs par mois
+- **Pièces à Jouer (PAJ)** · la recherche de pièces de théâtre par une IA qui discute avec vous
+- **Trentscale** · une académie de trading en ligne, avec des vidéos protégées contre la fuite
 
-<br clear="both">
+Le code de ces projets appartient à mes clients. Chaque cas est raconté en détail sur [thibosmt.fr/cas-clients](https://www.thibosmt.fr/cas-clients). En public ici, [Taskly](https://github.com/thibaultsmt/Taskly), mon gestionnaire de tâches web et desktop (TanStack Start, Tauri, copilote IA).
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-</div>
+### Comment je travaille
 
-###
+- Je code avec l'IA (Claude Code) et je relis chaque ajout avant qu'il parte en prod, avec des tests qui bloquent ce qui casse.
+- Mes clients suivent l'avancement dans leur espace client, sans avoir à relancer.
+- Un seul interlocuteur, sur le technique comme sur le produit.
 
-<h4 align="left">Stats :</h4>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thibaultsmt&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=react&locale=en&hide_border=false&order=1" height="140" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thibaultsmt&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=4&theme=react&hide_border=true&order=2" height="140" alt="languages graph"  />
-</div>
-
-###
-
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/thibaultsmt/thibaultsmt/output/snake.svg" alt="Snake animation" />
-
-###
-
-<h4 align="left">Social :</h4>
-
-###
+### Stack
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/thibault-schmitt/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,nestjs,postgres,tailwind,docker,vercel&perline=9" height="44" alt="React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL, Tailwind CSS, Docker, Vercel" />
 </div>
 
-###
+TanStack Start · Drizzle · Better Auth · Stripe · Hono · Claude API
+
+### Me contacter
+
+- Site · [thibosmt.fr](https://www.thibosmt.fr)
+- LinkedIn · [thibault-schmitt](https://www.linkedin.com/in/thibault-schmitt/)
+- Malt · [thibaultschmitt1](https://www.malt.fr/profile/thibaultschmitt1)
+- Un échange de 15 min · [cal.com](https://cal.com/thibault-schmitt-73eqhi/secret)
