@@ -2,6 +2,8 @@
 
 Développeur fullstack freelance React / Node.js, basé à Marseille.
 
+<img src="assets/stats.svg" alt="4 108 contributions sur 12 mois, 962 pull requests fusionnées, 25 dépôts, TypeScript à 92 %" width="100%" />
+
 Votre développeur est parti, ou le poste est ouvert depuis des semaines, et la roadmap glisse. Je prends le relais dans votre code le temps que vous recrutiez, ou je renforce votre équipe produit sur un chantier précis.
 
 ### Produits livrés
