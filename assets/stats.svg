@@ -13,7 +13,7 @@ text{font-family:G,-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
 <text x="78" y="60" style="font-size:14px;font-weight:500;fill:#15803D">Disponible pour des missions</text>
 <line x1="284" y1="55" x2="316" y2="55" stroke="#0D0D0D" stroke-width="1.5"/>
 <text x="328" y="59" class="eb">GITHUB · 12 DERNIERS MOIS</text>
-<text x="48" y="128" style="font-size:52px;font-weight:500;letter-spacing:-2px;fill:#0D0D0D">4 108 contributions</text>
+<text x="48" y="128" style="font-size:52px;font-weight:500;letter-spacing:-2px;fill:#0D0D0D">4 110 contributions</text>
 <text x="48" y="160" style="font-size:18px;fill:#6B6B73">Presque toutes dans des dépôts privés de clients. Le code reste chez eux.</text>
 <rect x="48" y="186" width="210" height="88" rx="20" fill="url(#o)"/><text x="68" y="230" class="big" fill="#FFFFFF">962</text><text x="68" y="256" class="s" fill="#FFE7DC">pull requests fusionnées</text>
 <rect x="270" y="186" width="120" height="88" rx="20" fill="#FFFFFF" stroke="#ECECEF"/><text x="290" y="230" class="big" fill="#0D0D0D">25</text><text x="290" y="256" class="s" fill="#55555D">dépôts à moi</text>
