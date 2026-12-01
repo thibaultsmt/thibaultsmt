@@ -1,0 +1,30 @@
+name: Carte de stats du profil
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # tous les jours vers 6 h à Paris
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Le jeton de la CI rafraîchit contributions et calendrier (privé compris).
+      # PR, dépôts et langages restent ceux de data/static.json (node scripts/stats.mjs --full en local).
+      - run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit si la carte a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg
+          git diff --cached --quiet || (git commit -m "Stats du profil" && git push)
